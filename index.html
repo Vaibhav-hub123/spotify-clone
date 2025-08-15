@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/library.css">
+    <link rel="stylesheet" href="css/audio.css">
+</head>
+<body>
+    <div class="spotify-structure">
+        <div class="library-structure">
+            <div class="top-layer">
+                <div class="library-text">Your Library</div>
+                <div class="create-button-container">
+                    <button class="lib-button">
+                        <div class="plus">+</div>
+                        <div class="create">Create</div>
+                    </button>
+                </div>
+            </div>
+
+            <div class="middle-layer">
+                <button class="lib-button m">Playlists</button>
+                <button class="lib-button m">Artists</button>
+            </div>
+
+            <div class="lib-playlists">
+            </div>
+        </div>
+
+        <div class="playlist-structure">
+            <div class="playlist-details" >
+                <div class="playlist-image">
+                    <img src="image/Spotify_Primary_Logo_RGB_Green.png" class="image-in-playlist-detail" >
+                </div>
+                <div class="playlist-info">
+                    <div class="playlist-type">Pulbic Playlist</div>
+                    <div class="playlist-name">Playlist Name</div>
+                    <div class="user-info-container">
+                        <div class="user-info">VAIBHAV AGRAHARI </div>
+                        <span class="songlist-info"> <strong>&#183;</strong> 1 save <strong>&#183;</strong> 5 Songs, about 16 min 58 sec</span>
+                    </div>           
+                </div>
+            </div>
+            <div class="play-Options">
+                <button class="play-button">
+                    <span class="play-pause-icon"></span>
+                </button>
+            </div>
+            <div class="songs-info-storage">
+                <div class="hashtag"># </div>
+                <div class="title"><span class="border-between">|</span> Title</div>
+                <div class="album"><span class="border-between">|</span> Album</div>
+                <div class="duration"><span class="border-between">|</span> Duration</div>
+            </div>
+            <div class="songs">
+                
+                
+            </div>
+        </div>
+    </div>
+    
+    <div class="audio-player-css">   
+        <div class="player-buttons">     
+            <div class="pause-play-button">
+                <img src="image/play-button.webp" class="play-button-image" id="play-button">
+                <img src="image/pause-button.jpg" class="pause-button-image" id="pause-button">
+            </div>  
+                 
+            <div>
+                <div class="progress-bar-css">
+                    <span id="current-time">0:00</span>
+                    <input type="range" id="progress-bar" value="0" min="0" step="1">
+                    <span id="total-duration">0:00</span>
+                </div>
+            </div>
+        </div><br>
+        
+    </div>
+    <script type="module" src="script/song.js"></script>
+    <audio  id="audio-player" controls style="display: none;"></audio>
+    
+</body>
+</html>

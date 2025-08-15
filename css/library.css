@@ -1,0 +1,95 @@
+.library-structure{
+    flex: 1;
+    background-color: rgb(20, 20, 20);
+    border-radius: 10px;
+    margin-right: 10px;
+    padding-top:20px;
+    padding-right:15px;
+    padding-left:15px;
+}
+
+.top-layer{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.library-text{
+    font-size: 14px;
+    font-weight: bold;
+}
+.create-button-container{
+    align-items: center;
+    text-align: center;
+}
+.lib-button{
+    border: none;
+    color: white;
+    height: 30px;
+    border-radius: 30px;
+    background-color: rgb(35, 35, 35);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding-left: 12px;
+    padding-right: 12px;
+    transition: background-color .5s;
+    cursor:pointer;
+}
+.lib-button:hover{
+    background-color: rgb(51, 51, 51);
+}
+.plus{
+    font-size: 26px;
+    font-family: 'Courier New', Courier, monospace;
+    padding-right: 10px;
+}
+.create{
+    font-weight: bold;
+}
+
+
+.middle-layer{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+.m{
+    margin-right: 10px;
+}
+
+
+.lib-playlists{
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.lib-list{
+    padding: 8px;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: 50px auto;
+    align-items: center;
+    border-radius: 5px;
+}
+.lib-list-image{
+    width: 35px;
+    box-shadow: 1px 1px 10px rgb(51, 51, 51);
+}
+.name-info-container{
+    font-size: 14px;
+}
+.lib-playlist-name{
+    font-weight: 500;
+}
+.lib-playlist-info{
+    font-size: 12px;
+    margin-top: 3px;
+    color: rgb(128, 128, 128);
+}
+.lib-list:hover{
+    background-color: rgb(35, 35, 35);
+}
